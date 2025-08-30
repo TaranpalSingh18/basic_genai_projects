@@ -1,0 +1,20 @@
+"""
+Tool ek esi cheez hai jo sirf ek kaam kart sakti hai
+jese tune wikipedia scrape karni hai toh 
+tool use hota hai
+
+on the other hand, agent multiple tools se banta hai
+also chains ke through hum multiple tools ko connect kar sakte hai
+
+par agent ke paas hoti hai decision makuing power,
+lekin agar hum agent ko tools ke chains se banane ki koshish karenge toh bhaii 
+hardcoded hojayega sab kuch, agent ki saari decision makiung power chali jayegi
+
+Example prompt to make agents:
+You are an assistant with these tools: [Calculator, Search, Summarizer].
+For each question:
+1. Think step by step about what’s needed.
+2. Decide which tool (or chain) to call.
+3. Execute it and use the result.
+4. Stop when you can answer the user.
+"""

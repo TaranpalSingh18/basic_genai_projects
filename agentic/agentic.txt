@@ -1,0 +1,14 @@
+ai agents: handles only specific tasks. they have limited autonomy (no complete independece)
+--> have predefined rules, they are just single entity with a focussed purpose. 
+--> Eg: Customer Service Chatbot (answers basic questions)
+
+agentic ai: framework that handles mutiple ai agents, focusess on multiple AI agents, autonomous (independent), have the ability to learn and make decisions
+--> works on autonomous decision based and real time data and circumstances.
+--> network of agents working together to achieve a goal.
+
+eg: agent1 communiocates with agent2 and agent3. 4 Factors to be kept in mind: 
+--> Perception : Gather as much as data possible
+--> Reasoning: Understand what's going on?
+--> Action: Take a specific action.
+--> Learning: It improves and adapts over time.
+
